@@ -1,0 +1,7 @@
+{
+  "name": "m18kart",
+  "user": "ubuntu",
+  "install": "[ ! -d '/agent/repos/m18kart' ] || cd '/agent/repos/m18kart' || exit $?\nbash .cursor/cloud-agent-install.sh",
+  "start": "[ ! -d '/agent/repos/m18kart' ] || cd '/agent/repos/m18kart' || exit $?\nbash .cursor/cloud-agent-start.sh",
+  "ports": [5000]
+}
